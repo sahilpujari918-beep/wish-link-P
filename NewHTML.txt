@@ -1,0 +1,21 @@
+<p><!DOCTYPE html> <html lang=&quot;en&quot;> <head> <meta charset=&quot;UTF-8&quot;> <title>11:11 &#55357;&#56491;</title></p>
+
+<p><style>  body {  margin: 0;  height: 100vh;  display: flex;  justify-content: center;  align-items: center;  background: linear-gradient(135deg, #ff9a9e, #fad0c4);  font-family: Arial, sans-serif;  overflow: hidden;  }</p>
+
+<p> #popup {  display: none;  position: fixed;  top: 50%;  left: 50%;  transform: translate(-50%, -50%);  background: white;  padding: 20px;  border-radius: 20px;  text-align: center;  box-shadow: 0 10px 30px rgba(0,0,0,0.3);  animation: fadeIn 1s ease;  }</p>
+
+<p> img {  width: 250px;  border-radius: 15px;  }</p>
+
+<p> h2 {  color: #ff4d6d;  margin-top: 10px;  }</p>
+
+<p> p {  color: #444;  font-size: 14px;  }</p>
+
+<p> @keyframes fadeIn {  from {opacity: 0; transform: translate(-50%, -60%);}  to {opacity: 1; transform: translate(-50%, -50%);}  } </style> </head></p>
+
+<p><body></p>
+
+<p><div id=&quot;popup&quot;>  <img src=&quot;https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif&quot; alt=&quot;romantic gif&quot;>  <h2>It's 11:11 &#55357;&#56491;</h2>  <p>Make a wish&#8230; maybe about us? &#10084;&#65039;</p> </div></p>
+
+<p><script>  window.onload = function() {  setTimeout(() => {  document.getElementById(&quot;popup&quot;).style.display = &quot;block&quot;;  }, 1000);  }; </script></p>
+
+<p></body> </html></p>
